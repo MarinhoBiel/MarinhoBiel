@@ -1,10 +1,10 @@
 <h1 align="center">Olá, sou o José Gabriel 👋</h1>
-<h3 align="center">Analista de Dados | Python, SQL e Power BI</h3>
+<h3 align="center">Programador Júnior | Python, SQL e Power BI</h3>
 
 <p align="center">
   📍 São Paulo, Brasil &nbsp;|&nbsp;
-  🎓 Engenharia de Software (UniFCV, conclusão Dez/2026) &nbsp;|&nbsp;
-  💼 Analista de Dados na Expresso Rio Vermelho
+  🎓 Bacharel em Engenharia de Software (Unicive, 2026) &nbsp;|&nbsp;
+  💼 Programador Júnior (Python) na Expresso Rio Vermelho
 </p>
 
 ---
@@ -35,6 +35,8 @@ com foco em automação e padronização de processos.
 
 **Automação:** orquestração e monitoramento de rotinas agendadas · web scraping · consumo de APIs
 
+**IA aplicada:** desenvolvimento assistido por IA (Claude Code) · agentes e Skills · integração via MCP
+
 **Ferramentas:** Git · Docker · Linux · Anaconda
 
 ---
@@ -50,17 +52,14 @@ com foco em automação e padronização de processos.
 
 ### 🚀 Projeto em destaque
 
-**[Task-Scheduler-Optimizer](https://github.com/MarinhoBiel/Task-Scheduler-Optimizer)**
-Painel de monitoramento de rotinas agendadas no Windows Task Scheduler.
-Inventaria as tarefas, detecta conflitos de horário entre rotinas concorrentes,
-identifica falhas de execução pelo código de retorno, calcula atraso de
-execução e sinaliza robôs "esquecidos". Classifica automações por tecnologia
-(Python, PowerShell, BAT, EXE) e exporta os dados para BI (CSV/Parquet),
-além de gerar um relatório completo em Excel.
+**[Orquestrador-Python](https://github.com/MarinhoBiel/Orquestrador-Python/tree/main/automation-orchestrator)**
+Orquestrador de automações para Windows. Centraliza scripts Python, `.exe` e
+`.bat` em um único processo, com agendamento por YAML, controle de
+paralelismo, timeout, monitoramento de memória e histórico de execuções.
 
 ---
 
-### 🌱 Aprendendo / cursando atualmente
+### 🌱 Cursos
 
 - A Era da IA: Machine Learning, LLMs, IA Generativa e Agentes — DIO
 - Preparando dados para análise (Power BI) — Fundação Bradesco
